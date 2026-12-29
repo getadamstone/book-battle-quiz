@@ -81,7 +81,8 @@
       ${[1, 2, 3, 4].map(n => `<section class="shelf"><div class="shelfhead"><h2>Shelf ${n}</h2>${buttons(n)}</div>
         <div class="row">${booksOn(n).map(b => `<button class="book" style="--c:${b.cover[1]}" data-go="book" data-id="${b.id}">
           <span class="pic" aria-hidden="true">${b.cover[0]}</span><span class="name${b.title.length > 30 ? " long" : ""}">${esc(b.title)}</span>${stars(b.id)}</button>`).join("")}</div></section>`).join("")}
-      <section class="shelf everything"><div class="shelfhead"><h2>All 16 books</h2>${buttons("all")}</div></section>`);
+      <section class="shelf everything"><div class="shelfhead"><h2>All 16 books</h2>${buttons("all")}</div></section>
+      <section class="shelf everything"><div class="shelfhead"><h2>Battle questions</h2><div class="modes"><button data-go="dog">Play</button></div></div></section>`);
   }
 
   // ---------- learn ----------
@@ -247,9 +248,13 @@
       if (save()) card(); else el.textContent = "Couldn't save on this device";
     }
   };
+  const dog = obobDog({ show, bar, esc, scene, hookBlock });
+  Object.assign(actions, dog.actions);
   app.addEventListener("click", e => {
     const el = e.target.closest("[data-go]");
-    if (el && !el.disabled) actions[el.dataset.go](el.dataset, el);
+    if (!el || el.disabled) return;
+    dog.leave(); // a slow reply must not replace the screen being opened
+    actions[el.dataset.go](el.dataset, el);
   });
   home();
 })();

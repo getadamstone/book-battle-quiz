@@ -56,6 +56,13 @@ textarea { width:100%; font:inherit; padding:12px; border:2px solid #b6c6d6; bor
 .judge { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:10px; } .judge button { min-height:64px; } .result + .kind { margin-top:18px; }
 .again { list-style:none; padding:0; display:grid; gap:10px; } .again button { width:100%; background:#fff; padding:12px 16px; display:flex; gap:14px; align-items:center; text-align:left; } .again button > span:first-child { font-size:32px; }
 
+.ask h1.long { font-size:30px; line-height:1.25; } .judge.three { grid-template-columns:repeat(3,1fr); }
+.kinds { margin-top:18px; } .quiet { margin-top:16px; font-size:17px; } a { color:var(--go); }
+input { width:100%; min-height:52px; font:inherit; padding:10px 12px; border:2px solid #b6c6d6; border-radius:12px; margin-bottom:12px; }
+input:focus-visible,a:focus-visible { outline:4px solid var(--gold); outline-offset:2px; box-shadow:0 0 0 2px var(--ink); }
+.steps { padding-left:26px; margin:0 0 20px; } .steps li { margin-bottom:8px; }
+.recap { list-style:none; padding:0; display:grid; gap:10px; margin:10px 0 0; } .recap li { background:var(--paper); border-radius:14px; padding:12px 16px; } .recap .small { margin-top:4px; }
+
 @media (max-width:640px) {
   .top { flex-direction:column; align-items:start; gap:6px; } .top h1 { font-size:34px; }
   .shelfhead { flex-wrap:wrap; } .row { grid-template-columns:1fr 1fr; } .modes button { padding:8px 15px; }

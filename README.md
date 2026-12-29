@@ -12,7 +12,17 @@ Titles and authors come from the [official list](https://www.oregonbattleofthebo
 
 Each book earns three stars, one each for knowing the author, knowing the title, and saying it from memory. A star takes two right answers in a row, in separate rounds.
 
-Progress is saved only on the device. Nothing is sent anywhere.
+- **Battle questions:** "In Which Book" and story questions, live from [OBOB.dog](https://obob.dog). Needs a one-time setup by a grown-up, described on the screen itself.
+
+Stars and hooks are saved only on the device. Battle answers are sent to OBOB.dog so it can bring back missed questions.
+
+## OBOB.dog questions
+
+OBOB.dog is an independent, free practice site. It does not run or endorse this app, and its questions are not official. Its [developer terms](https://obob.dog/developers/terms) shape how `obobdog.js` works:
+
+- Questions are for non-commercial practice, not republishing. Never commit any to this repository.
+- Never commit the API key or reader code. They are typed on the iPad and stored there encrypted.
+- Each question shows its source, and only real answers are sent.
 
 ## Changing the words
 
@@ -20,7 +30,7 @@ All book facts, hooks and pictures are in `books.js`. The memory hooks are wordp
 
 ## Coming next
 
-1. "In Which Book" and story questions
+1. Our own story questions with memory hooks
 2. Battle mode
 3. Missed-question review and a parent page
 
